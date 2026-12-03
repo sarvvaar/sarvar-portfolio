@@ -19,6 +19,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -140,23 +142,27 @@ router = Router()
         <h3 data-i18n="p1_t">Multilingual website for an agricultural exporter</h3>
         <p data-i18n="p1_d">Website for Nargiz Sarvar, a company that grows and exports ferula (asafoetida). Content was taken from a PDF catalog, translated into three languages and turned into a fast, mobile-first site with a gallery, map, WhatsApp contact, downloadable catalog, SEO and link previews.</p>
         <ul class="stack"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>i18n</li><li>Netlify</li></ul>
-        <a class="btn btn-primary btn-sm" href="https://nargizsarvar.uz" target="_blank" rel="noopener"><span data-i18n="visit">Visit website</span> ↗</a>
+        <div class="p-actions">
+          <a class="btn btn-primary btn-sm" href="https://nargizsarvar.uz" target="_blank" rel="noopener"><span data-i18n="visit">Visit website</span> ↗</a>
+          <a class="btn btn-ghost btn-sm" href="https://github.com/sarvvaar/nargiz-sarvar-website" target="_blank" rel="noopener"><span data-i18n="code">View code</span> ↗</a>
+        </div>
       </div>
     </article>
 
     <div class="grid-3">
       <article class="project">
         <div class="p-visual chat" aria-hidden="true">
-          <div class="msg in">Welcome! What would you like?</div>
-          <div class="kb"><span>Menu</span><span>My orders</span><span>Book a table</span><span>Contact</span></div>
-          <div class="msg out">1× Latte — $3.50</div>
-          <div class="msg in">Order #128 received ✓</div>
+          <div class="msg out">Qarshi</div>
+          <div class="msg in">📍 <b>Qarshi</b><br>🌡 Harorat: <b>18°C</b><br>💨 Shamol: 3.2 m/s</div>
+          <div class="kb"><span>🕐 Soatma-soat</span><span>🔔 Har kuni</span></div>
+          <div class="msg in">⚠️ Ertaga: 💨 Kuchli shamol</div>
         </div>
         <div class="p-body">
-          <p class="p-tag" data-i18n="p2_tag">Telegram bot</p>
-          <h3 data-i18n="p2_t">Cafe order & booking bot</h3>
-          <p data-i18n="p2_d">Menu with buttons, orders and table bookings, admin notifications and broadcasts to all users, with data stored in a database.</p>
-          <ul class="stack"><li>Python</li><li>aiogram</li><li>SQL</li></ul>
+          <p class="p-tag" data-i18n="p2_tag">Telegram bot · Open source</p>
+          <h3 data-i18n="p2_t">Weather bot for Uzbekistan</h3>
+          <p data-i18n="p2_d">Weather for any district or city in Uzbekistan by name or location: hourly forecast, daily subscriptions at a chosen time and evening warnings about dangerous weather. Deployed to a Linux server as a systemd service.</p>
+          <ul class="stack"><li>Python</li><li>python-telegram-bot</li><li>Open-Meteo API</li><li>Linux</li></ul>
+          <a class="btn btn-ghost btn-sm" href="https://github.com/sarvvaar/pogoda-weather-bot" target="_blank" rel="noopener"><span data-i18n="code">View code</span> ↗</a>
         </div>
       </article>
 

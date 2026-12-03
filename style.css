@@ -97,6 +97,8 @@ h3{font-size:1.15rem;font-weight:700;margin-bottom:8px}
 .p-body{padding:28px;display:flex;flex-direction:column;gap:6px;flex:1}
 .p-body p{color:var(--muted);font-size:.95rem}
 .p-body .btn{align-self:flex-start;margin-top:14px}
+.p-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.p-actions .btn{margin-top:0}
 .p-tag{font:600 .75rem "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)!important}
 .stack{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .stack li{font:500 .78rem "JetBrains Mono",monospace;padding:4px 10px;border-radius:6px;background:var(--bg2);color:var(--muted);border:1px solid var(--line)}
