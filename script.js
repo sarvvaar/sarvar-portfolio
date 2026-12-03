@@ -5,7 +5,7 @@ const LINKS = {
   fiverr:   "https://www.fiverr.com/sarvvaar",
   telegram: "https://t.me/sarvvaar",
   email:    "mailto:sarvarabduraxmonov2007@gmail.com",
-  github:   "https://github.com/sarvvaaar",
+  github:   "https://github.com/sarvvaar",
   linkedin: "https://www.linkedin.com/in/sarvar-abduraxmonov-64346a38a",
 };
 const PHOTO = "images/sarvar.jpg";  // e.g. "images/me.jpg" — leave empty to show initials
